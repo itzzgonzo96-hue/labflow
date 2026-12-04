@@ -1,0 +1,16 @@
+name: simple-dilution
+labware:
+  reagent_A: 1 mL
+  well_A1: 0 uL
+steps:
+  - action: transfer
+    source: reagent_A
+    destination: well_A1
+    volume: 50 uL
+  - action: mix
+    target: well_A1
+    cycles: 3
+  - action: incubate
+    target: well_A1
+    temperature: 37 C
+    duration: 10 min

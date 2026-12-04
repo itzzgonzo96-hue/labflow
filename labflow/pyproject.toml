@@ -1,0 +1,18 @@
+[project]
+name = "labflow"
+version = "0.1.0"
+description = "YAML-based protocol parser and simulator for lab automation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["pyyaml>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["labflow"]
